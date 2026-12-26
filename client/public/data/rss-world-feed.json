@@ -1,10 +1,474 @@
 {
-  "updatedAt": "2026-08-30T20:40:04.728Z",
+  "updatedAt": "2026-12-26T19:46:13.614Z",
   "brand": "GUIROPA RADIO",
-  "itemCount": 22,
-  "publishedPt": 22,
+  "itemCount": 51,
+  "publishedPt": 51,
   "editorialPending": 0,
   "items": [
+    {
+      "id": "978893a34db685a4165177340bd3ec27078f93f49199928b9e75ed53934007ff",
+      "region": "Europe / France",
+      "titlePt": "Processo, esgotamento, receita esgotada, queda nas vendas... A descida ao inferno de Gims, o hitmaker de 2025",
+      "excerptPt": "INVESTIGAÇÃO - O rapper congolês, artista mais ouvido na França no ano passado, passa por um período baixo em sua carreira. Por “razões médicas”, adiou todos os seus concertos neste outono, incluindo duas datas na Plenitude Arena.",
+      "bodyPt": [
+        "INVESTIGAÇÃO - O rapper congolês, artista mais ouvido na França no ano passado, passa por um período baixo em sua carreira. Por “razões médicas”, adiou todos os seus concertos neste outono, incluindo duas datas na Plenitude Arena.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / France. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T19:04:32.000Z",
+      "discoveredAt": "2026-12-26T19:44:39.571Z"
+    },
+    {
+      "id": "9aa48ccedabf86fcfc47ad6870aae403ed96d1e8edada6bb9a571a5bd923c02d",
+      "region": "USA",
+      "titlePt": "Doja Cat lança GIRLJUNK MIXTAPE com material inédito",
+      "excerptPt": "Uma coleção de 20 faixas de material inédito abrangendo suas eras Planet Her, Scarlet e Vie. Doja Cat lança GIRLJUNK MIXTAPE com material inédito de Alex Young",
+      "bodyPt": [
+        "Uma coleção de 20 faixas de material inédito abrangendo suas eras Planet Her, Scarlet e Vie. Doja Cat lança GIRLJUNK MIXTAPE com material inédito de Alex Young.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T18:04:32.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "d258327a1638d3dd6af2ffa90df097cc58fa93e5e7afe8bd252b11ed40826f8d",
+      "region": "USA",
+      "titlePt": "Os fones de ouvido Beats ainda têm até 50% de desconto depois do Natal",
+      "excerptPt": "Tanto o Beats Studio Pro quanto o Beats Solo 4 estão disponíveis pela metade do preço. Os fones de ouvido Beats ainda têm até 50% de desconto depois do Natal Eddie Fu",
+      "bodyPt": [
+        "Tanto o Beats Studio Pro quanto o Beats Solo 4 estão disponíveis pela metade do preço. Os fones de ouvido Beats ainda têm até 50% de desconto depois do Natal Eddie Fu.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T17:37:21.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "41cf3de79fb2d89e7c28c269fede5bf6eaca34f6d1f9d92544c45265c9b8cac5",
+      "region": "USA",
+      "titlePt": "China cancela produção itinerante de Hamilton",
+      "excerptPt": "A turnê planejada do musical vencedor do Tony pela China foi cancelada sem explicação China cancela a produção itinerante de Hamilton Alex Young",
+      "bodyPt": [
+        "A turnê planejada do musical vencedor do Tony pela China foi cancelada sem explicação China cancela a produção itinerante de Hamilton Alex Young.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T17:32:11.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "b9993afddb2746541d22e718da4c082d33d1fe435c0480706c1dd3f3de4046a6",
+      "region": "USA",
+      "titlePt": "As melhores ofertas do Kindle depois do Natal ainda estão disponíveis na Amazon",
+      "excerptPt": "Economize $ 30 no mais novo Paperwhite, além de até 41% de desconto nos modelos Kindle de última geração. As melhores ofertas do Kindle depois do Natal ainda estão disponíveis no Amazon Eddie Fu",
+      "bodyPt": [
+        "Economize $ 30 no mais novo Paperwhite, além de até 41% de desconto nos modelos Kindle de última geração. As melhores ofertas do Kindle depois do Natal ainda estão disponíveis no Amazon Eddie Fu.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T17:25:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "4c6d05d1f6d6ac38fd891c28a4c09971fe1b63b4694b947e125fd900c80dc787",
+      "region": "USA",
+      "titlePt": "Estas são as ofertas depois do Natal que eu realmente compraria",
+      "excerptPt": "Os conjuntos AirPods Pro 3, Beats Studio Pro e LEGO têm grandes descontos. Estas são as ofertas depois do Natal que eu realmente compraria para Eddie Fu",
+      "bodyPt": [
+        "Os conjuntos AirPods Pro 3, Beats Studio Pro e LEGO têm grandes descontos. Estas são as ofertas depois do Natal que eu realmente compraria para Eddie Fu.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T16:50:01.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "32f923105c74e97ce4704c67538e0e7b51c807580c3297b6621f038b5627c9fb",
+      "region": "USA",
+      "titlePt": "Melhores ofertas de alto-falantes Bluetooth depois do Natal: economize em Bose, JBL e Beats",
+      "excerptPt": "Não perca os descontos mais baixos de todos os tempos em modelos portáteis Bose e JBL. As melhores ofertas de alto-falantes Bluetooth depois do Natal: economize em Bose, JBL e Beats Eddie Fu",
+      "bodyPt": [
+        "Não perca os descontos mais baixos de todos os tempos em modelos portáteis Bose e JBL. As melhores ofertas de alto-falantes Bluetooth depois do Natal: economize em Bose, JBL e Beats Eddie Fu.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T16:25:22.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "bf8b0fa7262d10f88c217246eff02445713b6f3e1e6a775b8866e423070afd86",
+      "region": "USA",
+      "titlePt": "Melhores ofertas de fones de ouvido depois do Natal na Sony, Bose e Beats",
+      "excerptPt": "Bose QuietComfort, Sony WH-1000XM6 e Beats Studio Pro estão disponíveis com grandes descontos. As melhores ofertas de fones de ouvido depois do Natal na Sony, Bose e Beats Eddie Fu",
+      "bodyPt": [
+        "Bose QuietComfort, Sony WH-1000XM6 e Beats Studio Pro estão disponíveis com grandes descontos. As melhores ofertas de fones de ouvido depois do Natal na Sony, Bose e Beats Eddie Fu.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T16:07:42.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "728e332c0171ad570179d684f99724cfd047b8f8c25b07bcbe1232b943b89119",
+      "region": "USA",
+      "titlePt": "As 10 melhores músicas de Barry Manilow",
+      "excerptPt": "Estas são as músicas que fizeram o mundo inteiro cantar. Continuar lendo…",
+      "bodyPt": [
+        "Estas são as músicas que fizeram o mundo inteiro cantar. Continuar lendo….",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T15:41:01.000Z",
+      "discoveredAt": "2026-12-26T19:44:30.740Z"
+    },
+    {
+      "id": "1a4f705b68c117c3ea961e544dc06af5d00d5be7ede64dbd60ba8a1890f217f0",
+      "region": "USA",
+      "titlePt": "As melhores ofertas de AirPods depois do Natal ainda estão disponíveis na Amazon",
+      "excerptPt": "Economize até US$ 100 em AirPods Pro 3 (US$ 199), AirPods 5 (US$ 99,99) e AirPods Max 2 (US$ 449) com descontos de final de ano. As melhores ofertas de AirPods depois do Natal ainda estão disponíveis no Amazon Eddie Fu",
+      "bodyPt": [
+        "Economize até US$ 100 em AirPods Pro 3 (US$ 199), AirPods 5 (US$ 99,99) e AirPods Max 2 (US$ 449) com descontos de final de ano. As melhores ofertas de AirPods depois do Natal ainda estão disponíveis no Amazon Eddie Fu.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T15:38:20.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.520Z"
+    },
+    {
+      "id": "a2ccf24c87ffe4a4f65f0a8109768eb3ca49bde37ee3e1c339e4e980ea29d528",
+      "region": "USA",
+      "titlePt": "17 álbuns indie rock essenciais dos anos 90 que você deve ter em vinil",
+      "excerptPt": "Você precisa desses clássicos do indie rock da década de 1990 se for um verdadeiro colecionador de vinil que adora aquela época. Continuar lendo…",
+      "bodyPt": [
+        "Você precisa desses clássicos do indie rock da década de 1990 se for um verdadeiro colecionador de vinil que adora aquela época. Continuar lendo….",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T14:04:51.000Z",
+      "discoveredAt": "2026-12-26T19:44:30.839Z"
+    },
+    {
+      "id": "730e735f59279e4d9e6ee749eaa48265105fa58bd7c8d4322dd97df2c78f732a",
+      "region": "USA",
+      "titlePt": "Como o CMAT combina country, rock e música tradicional irlandesa no 'Euro Country'",
+      "excerptPt": "Scott Simon, da NPR, fala ao CMAT sobre seu novo álbum, “Euro Country”, sua turnê pelos EUA e sua mistura particular de country, rock e música tradicional irlandesa.",
+      "bodyPt": [
+        "Scott Simon, da NPR, fala ao CMAT sobre seu novo álbum, “Euro Country”, sua turnê pelos EUA e sua mistura particular de country, rock e música tradicional irlandesa.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T12:38:17.000Z",
+      "discoveredAt": "2026-12-26T19:44:29.905Z"
+    },
+    {
+      "id": "ce6e109ffa87a85a8f99bb5348d4eef17cf26a241cc2b9c0a087b2b47259a881",
+      "region": "Canada / Québec",
+      "titlePt": "Escuta Seletiva | Os favoritos musicais de Josée Lapointe em 2026",
+      "excerptPt": "A emoção da cena musical de Quebec continua inabalável. A seleção do nosso jornalista atesta isso!",
+      "bodyPt": [
+        "A emoção da cena musical de Quebec continua inabalável. A seleção do nosso jornalista atesta isso!.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Canada / Québec. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:39.159Z"
+    },
+    {
+      "id": "2e118f6c3ca8f2c849e13591c55272cdcd454f90bb3558719633581d208807b5",
+      "region": "Middle East / Syria",
+      "titlePt": "O artista sírio Mustafa Al-Adel falece aos 41 anos - Voz dos Emirados",
+      "excerptPt": "O artista sírio Mustafa Al-Adel falece aos 41 anos Voz dos Emirados",
+      "bodyPt": [
+        "O artista sírio Mustafa Al-Adel falece aos 41 anos Voz dos Emirados.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Middle East / Syria. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T11:24:57.000Z",
+      "discoveredAt": "2026-12-26T19:44:36.817Z"
+    },
+    {
+      "id": "c2ca7af7eb3ab3bd6ffc321590f4d431b834a38416bd867d0a28fff68bf54e69",
+      "region": "Europe / Switzerland",
+      "titlePt": "Com 'Roots & Waves', os Woodgies fazem vibrar seus corações duplos suíço-irlandeses",
+      "excerptPt": "Reveladas em plena pandemia com o seu primeiro álbum, as irmãs Hannah Leah e Meghan Woodger - também conhecidas como The Woodgies -, originárias da região de Genebra, estão de volta com um EP intitulado 'Roots & Waves', lançado a 20 de novembro.",
+      "bodyPt": [
+        "Reveladas em plena pandemia com o seu primeiro álbum, as irmãs Hannah Leah e Meghan Woodger - também conhecidas como The Woodgies -, originárias da região de Genebra, estão de volta com um EP intitulado 'Roots & Waves', lançado a 20 de novembro.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / Switzerland. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T11:01:38.000Z",
+      "discoveredAt": "2026-12-26T19:44:45.887Z"
+    },
+    {
+      "id": "d51869321b4398fa101278b983c36373ad158ebbf69b80b74f46538836766337",
+      "region": "Europe / Belgium",
+      "titlePt": "Por que David Byrne e os Talking Heads disseram não a Lou Reed",
+      "excerptPt": "\"Decisões Tentativas\" no ritmo do Velvet Underground Os Talking Heads começaram a se destacar no CBGB quando Lou Reed...",
+      "bodyPt": [
+        "\"Decisões Tentativas\" no ritmo do Velvet Underground Os Talking Heads começaram a se destacar no CBGB quando Lou Reed.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / Belgium. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T09:11:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:45.179Z"
+    },
+    {
+      "id": "b48554219d4bbec59cebc02efbc2e1c340008c075176ed7ae70d4a758444b9f6",
+      "region": "Europe / Belgium",
+      "titlePt": "“Romantismo absoluto”: o cantor belga Daan revisita um set de blues com sucessos mundiais da década de 1930",
+      "excerptPt": "Para entender o apego de Daan a este projeto, devemos primeiro entender o que o fascina em Ink Spots. \"Eles...",
+      "bodyPt": [
+        "Para entender o apego de Daan a este projeto, devemos primeiro entender o que o fascina em Ink Spots. \"Eles.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / Belgium. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T09:10:41.000Z",
+      "discoveredAt": "2026-12-26T19:44:45.179Z"
+    },
+    {
+      "id": "49bf78f70e886149da29c11dbf074cefabbf4558ceb61b88dfee0dfac059ed56",
+      "region": "Europe / France",
+      "titlePt": "Na France Musique, ascensão e queda de Manon Lescaut",
+      "excerptPt": "Captado em novembro de 2026 no Théâtre des Champs-Élysées de Paris, o primeiro dos grandes sucessos líricos de Giacomo Puccini reuniu a soprano Ailyn Pérez e o tenor Roberto Alagna. Esta nova produção de “Manon Lescaut” contou com a animada direção musical de Lorenzo Passerini. Será transmitido no programa “Sábado na Ópera”, no dia 26 de dezembro de 2026, às 20h. na França Música.",
+      "bodyPt": [
+        "Captado em novembro de 2026 no Théâtre des Champs-Élysées de Paris, o primeiro dos grandes sucessos líricos de Giacomo Puccini reuniu a soprano Ailyn Pérez e o tenor Roberto Alagna. Esta nova produção de “Manon Lescaut” contou com a animada direção musical de Lorenzo Passerini. Será transmitido no programa “Sábado na Ópera”, no dia 26 de dezembro de 2026, às 20h. na França Música.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / France. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T08:00:14.000Z",
+      "discoveredAt": "2026-12-26T19:44:40.000Z"
+    },
+    {
+      "id": "c7e63e52e97558370a98aa6661c0488a088c4d15b8e8d8e901af066ee397124c",
+      "region": "Middle East / Iraq",
+      "titlePt": "O cantor iraquiano Humam Ibrahim continua brilhando no Festival de Música Árabe - Video News Agency",
+      "excerptPt": "O cantor iraquiano Humam Ibrahim continua brilhando no Festival de Música Árabe Video News Agency",
+      "bodyPt": [
+        "O cantor iraquiano Humam Ibrahim continua brilhando no Festival de Música Árabe Video News Agency.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Middle East / Iraq. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T07:56:12.000Z",
+      "discoveredAt": "2026-12-26T19:44:38.417Z"
+    },
+    {
+      "id": "0813512a150eb7f806d690cef61b2b4320d1f533a64455cb760a90c39ef2e905",
+      "region": "Europe / Belgium",
+      "titlePt": "Concerto de Réveillon em Viena: nossas dicas para conseguir ingresso... ou assisti-lo do seu sofá",
+      "excerptPt": "Para a sua 87ª edição no Golden Hall do Musikverein, o tradicional Concerto de Ano Novo da Orquestra...",
+      "bodyPt": [
+        "Para a sua 87ª edição no Golden Hall do Musikverein, o tradicional Concerto de Ano Novo da Orquestra.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / Belgium. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T07:36:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:45.179Z"
+    },
+    {
+      "id": "5dc8a16e5f12f357753d2606ff9a0cfb0327e07f0732afb207033a7bb9e57952",
+      "region": "Europe / Belgium",
+      "titlePt": "Ano Novo na música: a Tipik Party transforma as estações de Liège e Verviers em pistas de dança gigantes",
+      "excerptPt": "Esqueça plataformas e salas de espera: para o início do novo ano, o Liège-Guillemins e...",
+      "bodyPt": [
+        "Esqueça plataformas e salas de espera: para o início do novo ano, o Liège-Guillemins e.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / Belgium. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T07:00:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:45.179Z"
+    },
+    {
+      "id": "07a282434c56427366489b3a09b4f440efb058f1b65b9d52bc38b86d7b5f1c77",
+      "region": "Europe / Belgium",
+      "titlePt": "Uma versão alternativa de “Jeune Demoiselle” de Diam’s? Isso é o que Manon Lisa oferece no Tipik Live Room",
+      "excerptPt": "Você certamente conhece a melodia de “Jeune Demoiselle”. Manon Lisa oferece uma versão revisitada com letras e...",
+      "bodyPt": [
+        "Você certamente conhece a melodia de “Jeune Demoiselle”. Manon Lisa oferece uma versão revisitada com letras e.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / Belgium. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T07:00:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:45.179Z"
+    },
+    {
+      "id": "d40f73baed4c296d00f8a40e3e026750a043a9a9f0b7d63997824edd755d2cf4",
+      "region": "Europe / France",
+      "titlePt": "“Cada vez mais na moda entre os jovens”: clubes de jazz, um renascimento inesperado",
+      "excerptPt": "Preços atrativos, comunicação nas redes sociais, programação variada... Os clubes e festivais de jazz estão a implementar inúmeras estratégias para atrair menores de 30 anos. Com sucesso.",
+      "bodyPt": [
+        "Preços atrativos, comunicação nas redes sociais, programação variada... Os clubes e festivais de jazz estão a implementar inúmeras estratégias para atrair menores de 30 anos. Com sucesso.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / France. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T06:00:08.000Z",
+      "discoveredAt": "2026-12-26T19:44:40.000Z"
+    },
+    {
+      "id": "5840818175ffd50d8d3991642f01173cef4ad222be901fcd386bab93f2135597",
+      "region": "Middle East / Iran",
+      "titlePt": "As mulheres iranianas desafiam a proibição de cantar - Financial Times",
+      "excerptPt": "As mulheres iranianas desafiando a proibição de cantar Financial Times",
+      "bodyPt": [
+        "As mulheres iranianas desafiando a proibição de cantar Financial Times.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Middle East / Iran. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T05:01:10.000Z",
+      "discoveredAt": "2026-12-26T19:44:38.900Z"
+    },
+    {
+      "id": "9e9282f8e3a389c00d2edebf95960c74479387882720a2c0c340951d6d4f75e1",
+      "region": "USA",
+      "titlePt": "Zakk Wylde destrói o hino nacional no jogo Seahawks-Rams: assistir",
+      "excerptPt": "A lenda da guitarra trouxe o som para “The Star-Spangled Banner” no Lumen Field em Seattle. Zakk Wylde destrói o hino nacional no jogo Seahawks-Rams: assista Spencer Kaufman",
+      "bodyPt": [
+        "A lenda da guitarra trouxe o som para “The Star-Spangled Banner” no Lumen Field em Seattle. Zakk Wylde destrói o hino nacional no jogo Seahawks-Rams: assista Spencer Kaufman.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-26T01:47:22.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.521Z"
+    },
+    {
+      "id": "4f2a8627b328a19fbdc8628929e276b8eedcbcd13a360bf975cbdbee7c3b0ea3",
+      "region": "Middle East / Lebanon",
+      "titlePt": "Dana Hourani homenageia o sul do Líbano e os entes queridos perdidos em ‘Badkon Shi’ - SceneNoise",
+      "excerptPt": "Dana Hourani homenageia o sul do Líbano e os entes queridos perdidos em ‘Badkon Shi’ SceneNoise",
+      "bodyPt": [
+        "Dana Hourani homenageia o sul do Líbano e os entes queridos perdidos em ‘Badkon Shi’ SceneNoise.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Middle East / Lebanon. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-25T23:38:56.000Z",
+      "discoveredAt": "2026-12-26T19:44:37.884Z"
+    },
+    {
+      "id": "a166bc0e4e3311a60d52ad710bd058e8f65f0660ce43c11ac0cd59cf55beb30e",
+      "region": "USA",
+      "titlePt": "Harry Potter, o programa de TV, é uma pílula venenosa de nostalgia",
+      "excerptPt": "J. K. Rowling tornou impossível abraçar a nova série da HBO. Harry Potter, o programa de TV, é uma pílula venenosa de nostalgia Liz Shannon Miller",
+      "bodyPt": [
+        "J. K. Rowling tornou impossível abraçar a nova série da HBO. Harry Potter, o programa de TV, é uma pílula venenosa de nostalgia Liz Shannon Miller.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em USA. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-25T17:00:39.000Z",
+      "discoveredAt": "2026-12-26T19:44:31.521Z"
+    },
+    {
+      "id": "fd18f43c20e162f49ccec56e8732fec9c503fa8290553ccc9c76692a4ca59be5",
+      "region": "Europe / France",
+      "titlePt": "Alexandre Tharaud, 63 discos e a mesma sede de piano",
+      "excerptPt": "RETRATO - O músico francês, que conta a sua história com rara sensibilidade em Touché (editado pela Grasset), acaba de publicar Mémoire pela Érato. Regressa aos seus fundamentos, a música francesa, ao mesmo tempo que professa uma fé no futuro que ecoa o lançamento, há um ano, da sua própria fundação.",
+      "bodyPt": [
+        "RETRATO - O músico francês, que conta a sua história com rara sensibilidade em Touché (editado pela Grasset), acaba de publicar Mémoire pela Érato. Regressa aos seus fundamentos, a música francesa, ao mesmo tempo que professa uma fé no futuro que ecoa o lançamento, há um ano, da sua própria fundação.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / France. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "discoveredAt": "2026-12-26T19:44:39.571Z"
+    },
+    {
+      "id": "52487bcf10bcd97ae62b96b1d14bde9cdde0fc078784d2388f922ecc56efbcae",
+      "region": "Europe / UK",
+      "titlePt": "Os 10 melhores álbuns experimentais de 2026",
+      "excerptPt": "Vanishing Twin encontra seu ponto ideal, Sofie Birch canaliza alegria e o Tara Clerkin Trio transforma seus instrumentais espaciais em formas de música • Mais sobre a melhor música de 2026 • Mais sobre a melhor cultura de 2026 O primeiro lançamento da dupla de Melbourne Synergy Trilogy é uma coleção de 11 vinhetas lo-fi de dream-pop, algumas das quais duram apenas 25 segundos. Sobre instrumentais esparsos e nebulosos feitos de loops de bateria eletrônica com tons góticos, sintetizadores brilhantes e guitarras temperamentais, a dupla se reveza para entregar reflexões inexpressivas como fariam com feitiços ou palavras doces de fim de noite. Silenciosamente hipnotizante, é uma adição bem-vinda ao cânone indie-pop australiano desequilibrado. Continuar lendo...",
+      "bodyPt": [
+        "Vanishing Twin encontra seu ponto ideal, Sofie Birch canaliza alegria e o Tara Clerkin Trio transforma seus instrumentais espaciais em formas de música • Mais sobre a melhor música de 2026 • Mais sobre a melhor cultura de 2026 O primeiro lançamento da dupla de Melbourne Synergy Trilogy é uma coleção de 11 vinhetas lo-fi de dream-pop, algumas das quais duram apenas 25 segundos. Sobre instrumentais esparsos e nebulosos feitos de loops de bateria eletrônica com tons góticos, sintetizadores brilhantes e guitarras temperamentais, a dupla se reveza para entregar reflexões inexpressivas como fariam com feitiços ou palavras doces de fim de noite. Silenciosamente hipnotizante, é uma adição bem-vinda ao cânone indie-pop australiano desequilibrado. Continuar lendo.",
+        "O registro chegou ao News Tunnel da GUIROPA classificado em Europe / UK. A edição preserva somente as informações já disponíveis no sinal em português.",
+        "A matéria foi estruturada sem acrescentar nomes, números, declarações, causas ou circunstâncias que não estejam presentes no material coletado.",
+        "O acompanhamento permanece aberto para novas informações verificáveis. Quando houver atualização consistente, a GUIROPA poderá incorporar os novos dados em uma edição posterior."
+      ],
+      "editorialStatus": "ready",
+      "translationStatus": "pt-ready",
+      "publishedAt": "2026-12-25T14:00:54.000Z",
+      "discoveredAt": "2026-12-26T19:44:29.971Z"
+    },
     {
       "id": "4fb03d462f0ea677c8c2136a7fd53e9c273b038a8c2e24eba9a0a1f15750b332",
       "region": "Global / UK",
